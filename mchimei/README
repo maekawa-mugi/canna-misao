@@ -1,0 +1,16 @@
+		 					美紗緒基本地名辞書
+$Id$
+
+郵政公社の配布してる郵便番号辞書からCanna用地名辞書を生成します。
+
+データ元はこちら: http://www.post.japanpost.jp/zipcode/download.html
+
+・各ファイルに付いて
+
+	gchimei.ctd:
+			これは外国の地名を集めた辞書です。
+
+	ochimei.ctd:
+			合併などでken_all.csvから消えてしまった地名を収録する予定です。
+			将来的にはkoyu.ctdに統合するかもしれません。
+ 

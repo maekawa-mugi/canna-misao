@@ -1,0 +1,36 @@
+canna-misao (0.99-5) unstable; urgency=low
+
+  * Add some words to msub.ctd and others.
+
+ -- Sugano "Koshian" Yoshihisa(E) <koshian@misao.gr.jp>  Sun, 25 Dec 2005 13:59:07 +0900
+
+canna-misao (0.99-4) unstable; urgency=low
+
+  * Check mmain.ctd (53%)
+  * Add many words to msub.ctd
+
+ -- Sugano "Koshian" Yoshihisa(E) <koshian@misao.gr.jp>  Fri, 12 Aug 2005 21:00:35 +0900
+
+canna-misao (0.99-3) unstable; urgency=low
+
+  * Delete `dh_clean' in Makefile
+  * Add chimei.ctd and kigo.ctd generating directories.
+
+ -- Sugano "Koshian" Yoshihisa(E) <koshian@misao.gr.jp>  Tue,  7 Jun 2005 15:32:11 +0900
+
+canna-misao (0.99-2) unstable; urgency=low
+
+  * Check mmain.ctd (52%)
+  * Add many words to msub.ctd
+
+ -- Sugano "Koshian" Yoshihisa(E) <koshian@misao.gr.jp>  Wed, 25 May 2005 15:20:00 +0900
+
+canna-misao (0.99-1) unstable; urgency=low
+
+  * Renewal and testing release.
+
+ -- Sugano "Koshian" Yoshihisa(E) <koshian@misao.gr.jp>  Wed, 10 Nov 2004 16:05:26 +0900
+
+Local variables:
+mode: debian-changelog
+End:

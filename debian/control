@@ -1,0 +1,14 @@
+Source: canna-misao
+Section: utils
+Priority: optional
+Maintainer: Sugano `Koshian' Yoshihisa(E) <koshian@misao.gr.jp>
+Build-Depends-Indep: debhelper (>> 3.0.0), canna
+Standards-Version: 3.5.9.0
+
+Package: canna-misao
+Architecture: all
+Depends: canna (>= 3.5b2-40)
+Description: Yet another supporting dictionaries for Canna
+ canna-misao is informal dictionaries for Canna based on Shion(canna-shion).
+ Much more words, geek's term, etc, etc included.
+ 
